@@ -35,9 +35,9 @@ class Settings(BaseSettings):
 
     # OpenAI-compatible AI Mentor Provider
     AI_PROVIDER: str = "openai_compatible"
-    AI_BASE_URL: str = "https://api.openai.com/v1"
+    AI_BASE_URL: str = "https://api.groq.com/openai/v1"
     AI_API_KEY: str = ""
-    AI_MODEL: str = "gpt-4o-mini"
+    AI_MODEL: str = "openai/gpt-oss-20b"
     AI_MAX_TOKENS: int = 900
     AI_TEMPERATURE: float = 0.4
 
